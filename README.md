@@ -10,7 +10,7 @@
 
 🔎 Também sou curioso sobre modelos de Inteligencia Artificial e Automação
 
-[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=MrSautchuk)](https://github.com/stats-organization/github-stats-extended)
+<!--[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=MrSautchuk)](https://github.com/stats-organization/github-stats-extended) -->
 
 ### O que eu já conheço... 
 
